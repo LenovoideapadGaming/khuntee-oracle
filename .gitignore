@@ -1,0 +1,38 @@
+# Databases
+*.sqlite3
+*.duckdb
+*.db
+*.db-journal
+
+# Binary
+*.bin
+*.wasm
+*.onnx
+*.parquet
+
+# Generated
+*.png
+*.jpg
+*.csv
+
+# Node
+node_modules/
+dist/
+.chromadb/
+
+# Temp
+tmp/
+.tmp/
+
+# Ephemeral brain folders (not tracked)
+ψ/active/
+ψ/incubate/
+ψ/learn/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
